@@ -51,6 +51,222 @@
       "archive": "CFD_Initial_Models.zip",
       "parts": 1,
       "archive_sha256": "2ee2132c923c14c41b6be5a500161f8ccc9c613898314305fdedbfa8046e20d0"
+    },
+    {
+      "group": "bath_spatial_full",
+      "name": "Bath_Spatial_inputs.zip.part01",
+      "bytes": 1468006400,
+      "sha256": "bfb825f1b768f8b2016623568cf4d9c9f032bde30fcc835a30685e0f263b88f5",
+      "archive": "Bath_Spatial_inputs.zip",
+      "parts": 3,
+      "archive_sha256": "76ae07c3c859cabae2d677534a1e9ae395511aa5166d5acb0ef917486703f578"
+    },
+    {
+      "group": "bath_spatial_full",
+      "name": "Bath_Spatial_inputs.zip.part02",
+      "bytes": 1468006400,
+      "sha256": "8dfd3e76d87c686d2ef04ed3f2601d4cf0b87a807bcf614525618ace5b597955",
+      "archive": "Bath_Spatial_inputs.zip",
+      "parts": 3,
+      "archive_sha256": "76ae07c3c859cabae2d677534a1e9ae395511aa5166d5acb0ef917486703f578"
+    },
+    {
+      "group": "bath_spatial_full",
+      "name": "Bath_Spatial_inputs.zip.part03",
+      "bytes": 1014774660,
+      "sha256": "2c5a2ffd83b8a52bf165bcf7a306ec204b266cdb5bbf47fd998e30ec2b226eeb",
+      "archive": "Bath_Spatial_inputs.zip",
+      "parts": 3,
+      "archive_sha256": "76ae07c3c859cabae2d677534a1e9ae395511aa5166d5acb0ef917486703f578"
+    },
+    {
+      "group": "bath_spatial_full",
+      "name": "Bath_Spatial_evaluation_only.zip.part01",
+      "bytes": 1468006400,
+      "sha256": "3ca21aff75c10f5d85ffca6dfab898b8f30d8ed871eb18f14bbca1da36b234cb",
+      "archive": "Bath_Spatial_evaluation_only.zip",
+      "parts": 2,
+      "archive_sha256": "ec183fe29983656a1f897770183d951f6704db17d80f243136767ba5071c04c1"
+    },
+    {
+      "group": "bath_spatial_full",
+      "name": "Bath_Spatial_evaluation_only.zip.part02",
+      "bytes": 98605724,
+      "sha256": "3e2e7808f6e87b8f462be7e05b26b0a2817478a79dbbccb065d76c27293b3c2d",
+      "archive": "Bath_Spatial_evaluation_only.zip",
+      "parts": 2,
+      "archive_sha256": "ec183fe29983656a1f897770183d951f6704db17d80f243136767ba5071c04c1"
+    },
+    {
+      "group": "bath_spatial_full",
+      "name": "Bath_Spatial_models.zip",
+      "bytes": 1133717,
+      "sha256": "f5a5149be6cad375290339aa7925a50fd8c336d625628ddd9d04ba71db140383",
+      "archive": "Bath_Spatial_models.zip",
+      "parts": 1,
+      "archive_sha256": "f5a5149be6cad375290339aa7925a50fd8c336d625628ddd9d04ba71db140383"
+    },
+    {
+      "group": "bath_spatial_full",
+      "name": "Bath_Spatial_frozen.zip",
+      "bytes": 907483579,
+      "sha256": "01a1a4a8422f557ed251da4b34b4dfeda224029bb7b70997ffd2d51f8a240975",
+      "archive": "Bath_Spatial_frozen.zip",
+      "parts": 1,
+      "archive_sha256": "01a1a4a8422f557ed251da4b34b4dfeda224029bb7b70997ffd2d51f8a240975"
+    },
+    {
+      "group": "bath_spatial_full",
+      "name": "Bath_Spatial_development.zip",
+      "bytes": 101554,
+      "sha256": "864fec2597addabe0796d21bd7b16d4ca5832d9dd368653e75101ee582259a26",
+      "archive": "Bath_Spatial_development.zip",
+      "parts": 1,
+      "archive_sha256": "864fec2597addabe0796d21bd7b16d4ca5832d9dd368653e75101ee582259a26"
+    },
+    {
+      "group": "bath_spatial_full",
+      "name": "Bath_Spatial_dev_scores.zip",
+      "bytes": 56003,
+      "sha256": "90de2d96870eb5a01c29da450898131baa96afe1d82f6c87a6af64e217e93a08",
+      "archive": "Bath_Spatial_dev_scores.zip",
+      "parts": 1,
+      "archive_sha256": "90de2d96870eb5a01c29da450898131baa96afe1d82f6c87a6af64e217e93a08"
+    },
+    {
+      "group": "bath_spatial_full",
+      "name": "Bath_Spatial_evaluation.zip",
+      "bytes": 1758232,
+      "sha256": "08d925d84c5856281feeab400ff7f6eddd3034e42cd21396c47afd7fdb87c1e9",
+      "archive": "Bath_Spatial_evaluation.zip",
+      "parts": 1,
+      "archive_sha256": "08d925d84c5856281feeab400ff7f6eddd3034e42cd21396c47afd7fdb87c1e9"
+    },
+    {
+      "group": "bath_spatial_full",
+      "name": "Bath_Spatial_moment_study.zip.part01",
+      "bytes": 1468006400,
+      "sha256": "3abd56be75af3869e1bcea78452807eecad957c0e1dad107e6d9cfa7a07fb4cd",
+      "archive": "Bath_Spatial_moment_study.zip",
+      "parts": 3,
+      "archive_sha256": "fffa7a67f3abd0ad68463c58b3acba65e6ea82be032c0a83ed914a158afc78b2"
+    },
+    {
+      "group": "bath_spatial_full",
+      "name": "Bath_Spatial_moment_study.zip.part02",
+      "bytes": 1468006400,
+      "sha256": "d29ac6ec15a51387c47b4e8fabffc5a275a870e3c17ae19a07c635177b7e80cf",
+      "archive": "Bath_Spatial_moment_study.zip",
+      "parts": 3,
+      "archive_sha256": "fffa7a67f3abd0ad68463c58b3acba65e6ea82be032c0a83ed914a158afc78b2"
+    },
+    {
+      "group": "bath_spatial_full",
+      "name": "Bath_Spatial_moment_study.zip.part03",
+      "bytes": 685187901,
+      "sha256": "67a8734141bc003c0b261663980814aebfe417e71edd4523ff8a5a062170d7fc",
+      "archive": "Bath_Spatial_moment_study.zip",
+      "parts": 3,
+      "archive_sha256": "fffa7a67f3abd0ad68463c58b3acba65e6ea82be032c0a83ed914a158afc78b2"
+    },
+    {
+      "group": "bath_spatial_full",
+      "name": "Bath_Spatial_operator_cache.zip.part01",
+      "bytes": 1468006400,
+      "sha256": "cbf61aba30e7b0c06f4dd4c4a0dc5b4c69c24140a468c8fef51fa165a18473b3",
+      "archive": "Bath_Spatial_operator_cache.zip",
+      "parts": 3,
+      "archive_sha256": "6e6106d15949a0934285092cc3d1dac1f1a523f12fd8c93e8c38f1444d1353b1"
+    },
+    {
+      "group": "bath_spatial_full",
+      "name": "Bath_Spatial_operator_cache.zip.part02",
+      "bytes": 1468006400,
+      "sha256": "388a19e5d9468080b4af0bc2e7e4724fa533aef681b649a468a4a8942a3bd8e6",
+      "archive": "Bath_Spatial_operator_cache.zip",
+      "parts": 3,
+      "archive_sha256": "6e6106d15949a0934285092cc3d1dac1f1a523f12fd8c93e8c38f1444d1353b1"
+    },
+    {
+      "group": "bath_spatial_full",
+      "name": "Bath_Spatial_operator_cache.zip.part03",
+      "bytes": 508052552,
+      "sha256": "10798ce6315fe20621f79411cf6e3b098b6730e2cb1ab764f34174f8ed8ddf85",
+      "archive": "Bath_Spatial_operator_cache.zip",
+      "parts": 3,
+      "archive_sha256": "6e6106d15949a0934285092cc3d1dac1f1a523f12fd8c93e8c38f1444d1353b1"
+    },
+    {
+      "group": "cfd_exports",
+      "name": "CFD_NineCase_Exports.zip",
+      "bytes": 1243802617,
+      "sha256": "f8d904dbd0ebe52160fa972b75e6d15e70024dcaa59c6ffafe83d54e13819057",
+      "archive": "CFD_NineCase_Exports.zip",
+      "parts": 1,
+      "archive_sha256": "f8d904dbd0ebe52160fa972b75e6d15e70024dcaa59c6ffafe83d54e13819057"
+    },
+    {
+      "group": "cfd_exports",
+      "name": "CFD_SpeedTime_Exports.zip.part01",
+      "bytes": 1468006400,
+      "sha256": "7e847013da480bc5070e625c88c17237fffc7424e367207f38958101ec1f33ad",
+      "archive": "CFD_SpeedTime_Exports.zip",
+      "parts": 6,
+      "archive_sha256": "e97f3772f65f0f7e91c6b9d940188b9bc92d9345d1ebfebecf1fee5ff809c09a"
+    },
+    {
+      "group": "cfd_exports",
+      "name": "CFD_SpeedTime_Exports.zip.part02",
+      "bytes": 1468006400,
+      "sha256": "c41d20ea4a0fb8801645cffbf452c38379e7ce0f5f5ba0fa9e9993385c85c70a",
+      "archive": "CFD_SpeedTime_Exports.zip",
+      "parts": 6,
+      "archive_sha256": "e97f3772f65f0f7e91c6b9d940188b9bc92d9345d1ebfebecf1fee5ff809c09a"
+    },
+    {
+      "group": "cfd_exports",
+      "name": "CFD_SpeedTime_Exports.zip.part03",
+      "bytes": 1468006400,
+      "sha256": "a7b1a3a9a182a8aa698a9f0af6564308580e779154adc2244f6b2a3e74639e38",
+      "archive": "CFD_SpeedTime_Exports.zip",
+      "parts": 6,
+      "archive_sha256": "e97f3772f65f0f7e91c6b9d940188b9bc92d9345d1ebfebecf1fee5ff809c09a"
+    },
+    {
+      "group": "cfd_exports",
+      "name": "CFD_SpeedTime_Exports.zip.part04",
+      "bytes": 1468006400,
+      "sha256": "6264ceaa7f83b41f7b733b248a35d24b06f72b81f0edea509692930b4f3e10b5",
+      "archive": "CFD_SpeedTime_Exports.zip",
+      "parts": 6,
+      "archive_sha256": "e97f3772f65f0f7e91c6b9d940188b9bc92d9345d1ebfebecf1fee5ff809c09a"
+    },
+    {
+      "group": "cfd_exports",
+      "name": "CFD_SpeedTime_Exports.zip.part05",
+      "bytes": 1468006400,
+      "sha256": "8f7c031ba28590817f20cdd1dec19dca4474a28f8e5d8dd52bdabccd489ec77c",
+      "archive": "CFD_SpeedTime_Exports.zip",
+      "parts": 6,
+      "archive_sha256": "e97f3772f65f0f7e91c6b9d940188b9bc92d9345d1ebfebecf1fee5ff809c09a"
+    },
+    {
+      "group": "cfd_exports",
+      "name": "CFD_SpeedTime_Exports.zip.part06",
+      "bytes": 970796217,
+      "sha256": "f844f1ae52d2b5dc44009c605da07bbab9f07ded39bc163703e12a54c8bd070b",
+      "archive": "CFD_SpeedTime_Exports.zip",
+      "parts": 6,
+      "archive_sha256": "e97f3772f65f0f7e91c6b9d940188b9bc92d9345d1ebfebecf1fee5ff809c09a"
+    },
+    {
+      "group": "figures",
+      "name": "Figure_Reproduction_Data.zip",
+      "bytes": 62088203,
+      "sha256": "e16452deac97ad0ffdf180c9bbb3447a0f576f419dbc6fe77ef16f3a302a993d",
+      "archive": "Figure_Reproduction_Data.zip",
+      "parts": 1,
+      "archive_sha256": "e16452deac97ad0ffdf180c9bbb3447a0f576f419dbc6fe77ef16f3a302a993d"
     }
   ]
 }

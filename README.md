@@ -28,6 +28,8 @@ https://github.com/YimLiu626/equilibrium-coupled-neural-surrogates/releases/tag/
 Verify assets against data_manifest.json before extraction.
 Files ending in .part01 and .part02 are binary pieces of one ZIP; concatenate them
 in numeric order before extracting.
+Alternatively, download_data.py verifies and extracts split archives without a
+joined temporary copy. See REPRODUCING.md for commands and directory layouts.
 
 ## Independent benchmark
 
