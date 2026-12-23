@@ -1,0 +1,62 @@
+{
+  "stage": "Paired-reference coverage correction; registered before new target generation",
+  "development_amplitudes": [
+    0.25,
+    0.45,
+    0.65,
+    0.85,
+    1.05
+  ],
+  "training_amplitudes": [
+    0.25,
+    0.45,
+    0.65,
+    0.85,
+    1.05
+  ],
+  "holdout_amplitudes": [
+    0.35,
+    0.55,
+    0.75,
+    0.95
+  ],
+  "Pe": [
+    2.0,
+    8.0,
+    32.0
+  ],
+  "Da": [
+    0.5,
+    2.0,
+    8.0
+  ],
+  "laws": [
+    "L",
+    "K"
+  ],
+  "cases": 162,
+  "train_cases": 90,
+  "test_cases": 72,
+  "training_times": [
+    0,
+    2
+  ],
+  "evaluation_times": [
+    0,
+    8
+  ],
+  "reference_field_times": [
+    0,
+    8
+  ],
+  "points_per_group": 768,
+  "training_combinations": "All ordered 3-of-5 amplitude triples at fixed law, Pe and Da",
+  "steps": 3600,
+  "seed_list": [
+    21072,
+    21073,
+    21074
+  ],
+  "heldout_labels_accessed": false,
+  "reason": "Initial single-interior triple did not cover inference reference spacings; initial data, weights and scores retained separately"
+}

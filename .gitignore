@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+data/
+datasets/
+*.zip
+*.npz
+*.npy
+*.pt
+*.h5
+*.pending

@@ -1,0 +1,29 @@
+{
+  "version": "1.0.0",
+  "assets": [
+    {
+      "group": "benchmark",
+      "name": "JCP_Benchmark.zip",
+      "bytes": 249260380,
+      "sha256": "8f1d75f83a6c697c15dd7947394fef6d576f359834956d2447db6709b8e2d2b9"
+    },
+    {
+      "group": "bath_spatial",
+      "name": "Predictor_700C.zip",
+      "bytes": 366772734,
+      "sha256": "dcf9562ad40f0c6d734beaf6ed50c970721e22a53c59e84d51f59cfdf08e4fcb"
+    },
+    {
+      "group": "bath_spatial",
+      "name": "Bath_Spatial_Study.zip",
+      "bytes": 54371456,
+      "sha256": "36142a13cc57dafaee5a3661884eee568a7f05d769ba3d45330da9c69711acf7"
+    },
+    {
+      "group": "bath_forecast",
+      "name": "Training_windows.zip",
+      "bytes": 1713224741,
+      "sha256": "d8989c8ba213ff2d59aa353e90fa59c1fad7a57f38c2df934b4d5d8a94613a17"
+    }
+  ]
+}

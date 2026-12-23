@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this software and its associated article."
+title: "Equilibrium-coupled neural surrogates for precipitation and redissolution in reactive transport"
+type: software
+version: 1.0.0
+authors:
+  - family-names: Liu
+    given-names: Yiming
+    affiliation: Shanghai University
+  - family-names: Wu
+    given-names: Guangxin
+    affiliation: Shanghai University
+repository-code: "https://github.com/YimLiu626/equilibrium-coupled-neural-surrogates"
+license: MIT
