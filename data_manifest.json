@@ -24,6 +24,33 @@
       "name": "Training_windows.zip",
       "bytes": 1713224741,
       "sha256": "d8989c8ba213ff2d59aa353e90fa59c1fad7a57f38c2df934b4d5d8a94613a17"
+    },
+    {
+      "group": "bath_forecast",
+      "name": "AlSi_Complete.zip.part01",
+      "bytes": 1468006400,
+      "sha256": "a6db1c98d8183af50f50b13872de2f9760b33fa5addca0bee9e7d6be735811df",
+      "archive": "AlSi_Complete.zip",
+      "parts": 2,
+      "archive_sha256": "d1da7bcb349bae4690cd32baefe6f3ef2f36c6ad3fcaa06c46df38d09b1dbc88"
+    },
+    {
+      "group": "bath_forecast",
+      "name": "AlSi_Complete.zip.part02",
+      "bytes": 712165837,
+      "sha256": "25887154df96de9ee67e1fcdea92cbbda594d550d5a203a49d67229a88f2f740",
+      "archive": "AlSi_Complete.zip",
+      "parts": 2,
+      "archive_sha256": "d1da7bcb349bae4690cd32baefe6f3ef2f36c6ad3fcaa06c46df38d09b1dbc88"
+    },
+    {
+      "group": "cfd_inputs",
+      "name": "CFD_Initial_Models.zip",
+      "bytes": 1032544779,
+      "sha256": "2ee2132c923c14c41b6be5a500161f8ccc9c613898314305fdedbfa8046e20d0",
+      "archive": "CFD_Initial_Models.zip",
+      "parts": 1,
+      "archive_sha256": "2ee2132c923c14c41b6be5a500161f8ccc9c613898314305fdedbfa8046e20d0"
     }
   ]
 }
